@@ -29,7 +29,7 @@ jobs:
           yamllint -d "{extends: default, rules: {line-length: {max: 200}, truthy: disable, document-start: disable}}" .github/workflows/
 
       - name: Lint with actionlint
-        uses: raven-actions/actionlint@v2
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2
 
   version-sync:
     name: Enforce single version source
